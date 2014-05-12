@@ -1,4 +1,4 @@
-### Composition:
+# Composition:
 
 ## Merge
 Merge tag 'hotfix-2014-05-02' into edx-west/rc-20140509.

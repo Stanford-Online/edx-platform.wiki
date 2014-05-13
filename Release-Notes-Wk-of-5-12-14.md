@@ -14,4 +14,4 @@ edx.org release notes are [here](http://edx-release-notes.readthedocs.org/en/lat
 
 ## Notable configuration changes
 
-* Enable git-repo backed workflow
+* Enable git-repo backed course authoring workflow

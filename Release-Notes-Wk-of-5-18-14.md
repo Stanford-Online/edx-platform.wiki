@@ -7,7 +7,7 @@ No merge this week.
 
 | Content | Commit Hash | Date |
 |---------|-------------|------|
-| [Mertics tab click handler fix and course level download buttons](https://github.com/edx/edx-platform/commit/) |9bc7a518ee22b5bbf11ff239d771ac6739f245ec|
+| Metrics tab click handler fix and course level download buttons | [9bc7a518ee22b5bbf11ff239d771ac6739f245ec](https://github.com/edx/edx-platform/commit/9bc7a518ee22b5bbf11ff239d771ac6739f245ec) |
 |  | [](https://github.com/edx/edx-platform/commit/) |  |
 
 ## Notable Configuration changes

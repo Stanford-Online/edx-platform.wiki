@@ -13,3 +13,4 @@ No merge this week.
 ## Notable Configuration changes
 
 * Change PLATFORM_NAME to "Stanford Online" (Tentative)
+* Change Zendesk user configuration (Tentative)

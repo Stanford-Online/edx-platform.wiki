@@ -1,9 +1,7 @@
 # Composition:
 
 ## Merge
-Merge tag 'hotfix-2014-05-02' into edx-west/rc-20140509.
-
-edx.org release notes are [here](http://edx-release-notes.readthedocs.org/en/latest/04-29-2014.html)
+No merge this week.
 
 ## Notable cherry-picks
 

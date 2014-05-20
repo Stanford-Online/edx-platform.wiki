@@ -12,4 +12,4 @@ No merge this week.
 
 ## Configuration changes
 
-* ~~ ~~ (Postponed)
+* Change PLATFORM_NAME to "Stanford Online" (Tentative)

@@ -1,3 +1,8 @@
+# Tag / Branch of release head
+e89f7f0 (HEAD, tag: edx-west/release-20140528, origin/edx-west/release, origin/edx-west/rc, edx-west/rc) Revert "Revert e34870bf3, return to upstream ora2"
+
+
+
 # Composition:
 
 ## Merge

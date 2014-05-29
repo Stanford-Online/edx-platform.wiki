@@ -14,6 +14,7 @@ No merge this week.
   * Engineering/Nano/Summer2014
   * Medicine/MedStats/Summer2014
   * HumanitiesSciences/Econ-1/Summer2014
+* Removed old MedStats tile
 * Edited convenience domain names for nano, mathlearning, medstats, econ1
 * Logging convenience domain names in a separate log file to measure usage
 * Added correct mongo replica pair configuration

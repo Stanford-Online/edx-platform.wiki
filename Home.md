@@ -5,3 +5,4 @@ Release Notes
 * [Week of 5/12/2014](https://github.com/Stanford-Online/edx-platform/wiki/Release-Notes-Wk-of-5-12-14)
 * [Week of 5/18/2014](https://github.com/Stanford-Online/edx-platform/wiki/Release-Notes-Wk-of-5-18-14)
 * [Week of 5/25/2014](https://github.com/Stanford-Online/edx-platform/wiki/Release-Notes-Wk-of-5-25-14)
+* [Week of 6/8/2014](https://github.com/Stanford-Online/edx-platform/wiki/Release-Notes-2014-06-08)

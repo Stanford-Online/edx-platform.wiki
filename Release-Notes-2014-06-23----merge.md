@@ -1,14 +1,18 @@
 # Release head
-
+[f0a1198](https://github.com/Stanford-Online/edx-platform/commit/f0a11988b4342e4de13f6bdb48c138e227a92162)
 
 ## Merge
-[2e36fb2](https://github.com/edx/edx-platform/commit/2e36fb293bf853d16c6ed9dab80d65cf05a9907a)
+[2e36fb2](https://github.com/Stanford-Online/edx-platform/commit/2e36fb293bf853d16c6ed9dab80d65cf05a9907a)
 
 ## Cherry-picks
-TODO: Giulio
+| Commit  |    Date     | Subject |
+|---------|-------------|---------|
+| c2bce25 | 2014-06-23 | Add theming to dashboard, about, register pages |
+| b121a15 | 2014-05-23 | fix metrics tab |
 
 ## Configuration
 
+Run Django migrations for cms/lms.
 
 Mongo index changes:
 
@@ -23,6 +27,5 @@ db.fs.files.ensureIndex({'_id.tag': 1, '_id.org': 1, '_id.course': 1, '_id.categ
 db.modulestore.active_versions.ensureIndex({'org': 1, 'offering': 1}, {'background':true});
 db.modulestore.structures.ensureIndex({'previous_version': 1}, {'background':true});
 db.modulestore.definitions.ensureIndex({'category': 1}, {'background':true});
-
 ```
 

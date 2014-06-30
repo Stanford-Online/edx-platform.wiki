@@ -41,5 +41,14 @@ Hotfix 2 - Forum Upgrade and Search Reindex
 
 Problem, 500's on new users, couldn't access Forum.  Found to be new code that was causing an API incompatibility btw. current code and comment service.  
 
-The fix was to push master of forum to stage and prod.  c4f5a1f2b3 4-June
+The fix was first, to push master of forum to stage and prod.  [c4f5a1f2b3][forumhash] 4-June.  Then we ran these two commands to recreate elasticsearch indexes
+
+```
+   heroku run rake search:create_index --app=stanford-edx-forums-stage
+   heroku run rake search:rebuild --app=stanford-edx-forums-stage
+```
+
+Changes made to stage, prod, carnegie, and CME in that order.
+
+  [forumhash]: https://github.com/Stanford-Online/cs_comments_service/commit/c4f5a1f2b3bf64d92f2896123c1017ac21082b11
 

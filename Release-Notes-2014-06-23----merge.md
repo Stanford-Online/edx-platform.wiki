@@ -29,3 +29,17 @@ db.modulestore.structures.ensureIndex({'previous_version': 1}, {'background':tru
 db.modulestore.definitions.ensureIndex({'category': 1}, {'background':true});
 ```
 
+
+Hotfix 1 - 
+================
+
+
+Hotfix 2 - Forum Upgrade and Search Reindex
+================
+
+30-June-2014, Sef
+
+Problem, 500's on new users, couldn't access Forum.  Found to be new code that was causing an API incompatibility btw. current code and comment service.  
+
+The fix was to push master of forum to stage and prod.  c4f5a1f2b3 4-June
+

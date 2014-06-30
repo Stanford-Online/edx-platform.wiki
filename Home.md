@@ -8,5 +8,5 @@ Release Notes
 * [Week of 6/8/2014](https://github.com/Stanford-Online/edx-platform/wiki/Release-Notes-2014-06-08)
 * [Week of 6/16/2014 -- config only](https://github.com/Stanford-Online/edx-platform/wiki/Release-Notes-2014-06-16----config-only)
 * [Week of 6/23/2014 -- merge](https://github.com/Stanford-Online/edx-platform/wiki/Release-Notes-2014-06-23----merge)
-* [Hotfix 2014-06-27](https://github.com/Stanford-Online/edx-platform/wiki/Release-Notes-2014-06-27--hotfix)
+
 

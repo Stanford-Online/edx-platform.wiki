@@ -2,6 +2,7 @@ Welcome to the Stanford Online edx-platform wiki.  This wiki is about Stanford O
 edx-platform, hosted at https://class.stanford.edu.
 
 Release Notes
+* [Week of 7/23/2014](https://github.com/Stanford-Online/edx-platform/wiki/Release-Notes-2014-07-23----merge)
 * [Week of 7/14/2014 -- merge](https://github.com/Stanford-Online/edx-platform/wiki/Release-Notes-2014-07-14----merge)
 * [Week of 6/23/2014 -- merge](https://github.com/Stanford-Online/edx-platform/wiki/Release-Notes-2014-06-23----merge)
 * [Week of 6/16/2014 -- config only](https://github.com/Stanford-Online/edx-platform/wiki/Release-Notes-2014-06-16----config-only)

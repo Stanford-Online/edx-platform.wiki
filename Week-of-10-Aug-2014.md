@@ -48,3 +48,8 @@ Thanks Giulio for doing the null theme work to begin with.
 
 PS - I did *not* make the carnegie-theme private.  The git play was hanging/blocking when that was done, frustrating, so I gave up debugging and just left public for now.
 ```
+
+
+Similar notice posted to the edx-code mailing list, see [here][list].
+
+  [list]: https://groups.google.com/d/msg/edx-code/VjVFT4-Etjw/twhGf-XqtocJ

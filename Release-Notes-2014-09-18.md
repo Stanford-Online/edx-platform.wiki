@@ -1,3 +1,14 @@
+Release Head:
+```
+commit 4294908f0f089d63a7b0dfb67b2d133cab4d6562 (tag: edx-west/release-20140918, origin/release, release)
+Merge: 8a09409 24b4813
+Author: Jason Bau <jbau@stanford.edu>
+Date:   Thu Sep 18 16:08:46 2014 -0700
+
+    Merge branch 'rc' into release
+
+```
+
 We merged upstream from tag hotfix-2014-09-12.
 
 Main feature merged seems to be the discussion forum supporting questions and discussions as distinct thread types.

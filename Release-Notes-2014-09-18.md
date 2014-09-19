@@ -9,7 +9,7 @@ Date:   Thu Sep 18 16:08:46 2014 -0700
 
 ```
 
-We merged upstream from tag hotfix-2014-09-12.
+We merged upstream from tag `hotfix-2014-09-12`.
 
 Main feature merged seems to be the discussion forum supporting questions and discussions as distinct thread types.
 

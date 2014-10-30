@@ -36,4 +36,5 @@ Date:   Wed Oct 29 13:05:02 2014 -0700
 
    Bulk captions download subs bug fix
 
+^^^ That was actually @njdup's feature, @jbau is just the one who merged it.
 ```

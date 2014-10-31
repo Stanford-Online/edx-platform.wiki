@@ -1,4 +1,17 @@
-## Features developed by the Stanford Team
+## Release Head
+```
+commit 39b136b4ce2f1d1bdff656784db2d609a32ca94f (HEAD, tag: edx-west/release-20141030, origin/release)
+Merge: bc9c5a3 ff0c5d7
+Author: Jason Bau <jbau@stanford.edu>
+Date:   Thu Oct 30 17:04:25 2014 -0700
+
+    Merge pull request #153 from Stanford-Online/rc
+    
+    RC into release
+
+```
+
+## Features
 ```
 commit 1ca9b531c4a5b14ebab987296712b1cb64377e42
 Merge: ae0ecaa a23d102
@@ -38,3 +51,15 @@ Date:   Wed Oct 29 13:05:02 2014 -0700
 
 ^^^ That was actually @njdup's feature, @jbau is just the one who merged it.
 ```
+
+## Merges / Cherry-picks
+None
+
+
+## Configuration
+
+tag: edx-west/release-20141030
+
+* Removed LPL Tile
+* lots of analytics changes
+* codejail changes in sudoers

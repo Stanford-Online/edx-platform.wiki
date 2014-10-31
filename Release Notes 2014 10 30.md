@@ -52,7 +52,7 @@ Date:   Wed Oct 29 13:05:02 2014 -0700
 ^^^ That was actually @njdup's feature, @jbau is just the one who merged it.
 ```
 
-## Merges / Cherry-picks
+## Merges / Cherry-picks / Migrations
 None
 
 

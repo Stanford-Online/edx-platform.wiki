@@ -21,6 +21,7 @@ Date:   Tue Dec 2 14:51:32 2014 -0800
 ```
 
 ## Notable changes
+* cs_commment_service was bumped to c32591b67b73550389f46f542c8c9561071bffe2
 * https://suclass.stanford.edu was provisioned
 * inline analytics bugfixed, can probably be advertised
 * cohorts

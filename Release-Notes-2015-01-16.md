@@ -1,5 +1,5 @@
 ## Release Head
-```
+
 ### platform
 * rc:
   Leaving in padding so tabs don't overlap as much
@@ -20,4 +20,3 @@
 ### configuration
 * rc:
   allow removal of old users
-```

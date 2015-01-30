@@ -1,0 +1,30 @@
+# Release Notes 2015-01-29
+
+## platform
+- Fix for bug in inline-analytics found on stage (David Adams)
+- Install "Submit and Compare" XBlock (stv)
+- Install Google Drive XBlock (stv)
+- Enable keyword substitution in emails on enrollment (Kevin Luo)
+- Fix for in-line analytics when name masks used. (David Adams)
+- Fix access so course staff can access inline analytics. (David Adams)
+- Leaving in padding so tabs don't overlap as much (Giulio Gratta)
+- Revert "add padding so tabs don't overlap as much" (Giulio Gratta)
+- Leaving in padding so tabs don't overlap as much (Giulio Gratta)
+- Revert "add padding so tabs don't overlap as much" (Giulio Gratta)
+- Fix access permissions for inline-analytics (David Adams)
+- Rename student submissions reports to responses reports (Kevin Luo)
+- Install Image Modal XBlock from PyPi (stv)
+- Implements keyword sub feature for bulk emails (njdup)
+- Reformat student submissions and fix unicode issue (Kevin Luo)
+- add some padding so tabs don't overlap as much (Giulio Gratta)
+- Fix feedback submission to work with direct access (Kevin Luo)
+- Make report problem modal work with direct access (Kevin Luo)
+- fix export for openassessment drafts (PLAT-249) (Adam Palay)
+- Fix display issues for report problem modal (Kevin Luo)
+- Fix Navigation arrow styling so that they show up (Giulio Gratta)
+- Stanford: Minimal change for LPL Long run (Joe Blaylock)
+- Fix overriding analytics css and simplify logic (Kevin Luo)
+
+## configuration
+- Fix DataDog iff script exists (stv)
+- Remove jumpbox user list (stv)

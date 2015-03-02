@@ -1,3 +1,9 @@
+## Local Code Development
+
+####[[Python Virtualenv Post-Activation Hooks]]
+How to set up python virtualenv post-activation hooks to automatically change directories and set up variables when when activation virtual environments.
+***
+
 ## Database Tasks
 
 ####[[Restarting Repairing Mongo]]

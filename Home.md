@@ -5,3 +5,8 @@ edx-platform, hosted at https://class.stanford.edu.
 Lists of features, bug fixes, and other code changes that were installed in various Stanford Open edX releases.
 
 ***
+
+##[[Protips|Pro-tips]]##
+Documentation by developers on how to do various tasks surrounding development of Open edX.
+
+***

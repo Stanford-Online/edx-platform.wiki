@@ -12,6 +12,7 @@
 * [[2014-10-30|Release Notes 2014 10 30]]
 * [[2014-10-23|Release Notes 2014 10 23]]
 * [[2014-10-14|Release Notes 2014 10 14]]
+
 #### 2014-9
 * [[2014-09-24 Hotfix |Release Notes 2014 09 24 Hotfix]]
 * [[2014-09-19 Hotfix |Release Notes 2014 09 19 Hotfix]]
@@ -22,6 +23,7 @@
 * [[2014-08-22|Release Notes 2014 08 22]]
 * [[2014-08-10|Release Notes 2014 08 10]]
 * [[2014-08-07|Release Notes 2014 08 07]]
+
 #### 2014-7
 * [[2014-07-31|Release Notes 2014 07 31 merge]]
 * [[2014-07-23|Release Notes 2014 07 23]]
@@ -29,6 +31,7 @@
 * [[2014-06-23|Release Notes 2014 06 23 -- merge]]
 * [[2014-06-16|Release Notes 2014 06 16 -- config only]]
 * [[2014-06-08|Release Notes 2014 06 08]]
+
 #### 2014-5
 * [[2014-05-25|Release Notes Wk of 5 25 14]]
 * [[2014-05-18|Release Notes Wk of 5 18 14]]

@@ -10,6 +10,10 @@ How to set up python virtualenv post-activation hooks to automatically change di
 How to repair Restart Mongo, when it doesn't do so automatically in devstack.
 ***
 
+####[[Connecting SequelPro to Devstack]]
+Entering settings and addressing potential hiccups when connecting SequelPro to Devstack for the first time.
+***
+
 ## Team Chat
 
 ####[[Connect to HipChat and Slack from a single client]]

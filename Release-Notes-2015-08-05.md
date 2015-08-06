@@ -1,0 +1,32 @@
+## platform
+- Install OLI Image Coding XBlock (stv)
+- Deactivate HTTPS on dev and devstack (Albert Liang)
+- Add LTI Upload tool to Student Admin page (=)
+- Upgrade YouTube API from v2 to v3 (muzaffaryousaf)
+- Transmit events to the OLI analytics service (Lydia Li)
+- Fix Bulksettings Problem Settings page linking (Albert Liang)
+- Move BulkSettingsUtil class (Albert Liang)
+- Skip test that had a hardcoded date expectation  MA-1038 (Jesse Zoldak)
+- Refactor tasks_helper.py (Albert Liang)
+- Fix 171 PEP8 errors (Albert Liang)
+
+## certificates
+- CME font resize per instructor feedback (Giulio Gratta)
+- Test designation text (stv)
+- Test CME renderer along with test suite (stv)
+- Refactor CME rendering (stv)
+- New CME Cert Layout (Giulio Gratta)
+- Remove unused kwarg (stv)
+- Prioritize cert_data over kwargs (`long_course`) (stv)
+- Add default UTF-8 coding to all Python files (stv)
+- Assert values only when feature enabled (stv)
+- Remove over-cautious input validation (stv)
+- Remove superfluous `service_variant` parameter (stv)
+- Remove NOOP code (stv)
+- Remove additional PEP8 violation (stv)
+- Remove unused boilerplate code (stv)
+- Update branding to reference new repository (stv)
+- Enable courses to translate all text on SoAs (Giulio Gratta)
+
+## configuration
+- youtube API key setting (Fred Smith)

@@ -130,6 +130,15 @@ git commit
 # into Stanford-Online:merge/candidate
 ```
 
+### Cherry-pick over additional commits
+
+There may be a better way to do this;
+I don't want to introduce an additional merge commit at this point.
+
+```shell
+git cherry-pick ${COMMIT_1_FROM_RESOLUTIONS_BRANCH} ${COMMIT_2_FROM_RESOLUTIONS_BRANCH} ...
+```
+
 You can now deploy from merge/candidate;
 this is the droid you're looking for.
 

@@ -1,0 +1,71 @@
+# Release Notes 2015-07-01
+
+## platform
+- Upgrade ImageModal XBlock
+- Update to latest SHA for xblock-free-text-response
+- Revert "Move studio dialog code into common"
+- Remove anonymous users from reports
+- Updated SHA of xblock-submit-and-compare
+- Revert "Display correct timezone on timestamp for question submission"
+- Enable discussion home panel
+- Display correct timezone on timestamp for question submission
+- Update SHA of qualtrics xblock
+- Turn on forum digest notifications by default
+- allow discussion post styles to be used in the teams space
+- updated responsive body class to .is-view-in-course
+- Move studio dialog code into common
+- add teams to responsive pages - fix content area padding
+- Fix PEP8 violations on master
+- Fix KeyError: 'designation' error oversight
+- Fix PEP8: W293 blank line contains whitespace
+- Fix PEP8: W291 trailing whitespace
+- Fix PEP8: E261 at least two spaces before inline comment
+- Backport title -> designation change
+- Add designation to regenerate_user_certificates
+- Include unpaid registrations in user data table
+- Adjust Register button and text to account for the DISABLE_REGISTER_BUTTON setting.
+- Remove certificates/views.py
+- Pass title through new certificates api
+- Remove unused forked CSS from legacy dashboard
+- Remove check for course tab uniqueness
+- Fix of discussion test broken by direct access
+- Attempt to find a solution to the tracking log issue.
+- Revert "Merge pull request #287 from Stanford-Online/azimpradhan/sysadmin-course-tabs"
+- pushed the unit ribbon in lms courseware to back which brought the user drop down to front TNL-3094
+- Remove unused filter field from Randomized Content Block edit form.
+- Allow hiding of discussion tab in CMS
+- Update requirements for Submit-And-Compare XBlock
+- Remove conflict markers
+- Fix for corner case where display is messed up for non-graphical displays.
+- Update requirements for analytics-api-client that has an increased timeout.
+- Modify text of Welcome Email
+- Update requirements to include Free-text XBlock.
+- Modify TOS and PP Links
+- Update requirements to include Qualtrics XBlock.
+- Remove some commented cruft from reqirements.
+- Edit link to edX Studio Documentation
+- add preventDefault to analytics button click
+- Move close button styling out of wrapper class
+- Fix styling for inline analytics feature
+- Move all styling into .inline-analytics-item class
+- Add test cases for unset API
+- Query courseware_studentmodule for metrics if API is not set up
+- Fix for inline analytics
+- Fix for 500's in some situations when the analytics data doesn't match the problem definition.
+- Allow CME registration to accept Fed 29 birthdays
+- Disable submit button on save click
+- Take SGA xBlock modal styling fix
+- Display of student analytics in-line on the problem page.
+- Remove ejabberd implementation
+- Fix PEP8 violations
+- Update according to feedback
+- WIP: sent test output to greg 20140912
+- Update and tag translations
+
+## configuration
+- Update sudo prerequisites
+- Set variable defaults
+- Revert "Include var_file to allow override COMMON_SHIB_ONLY_SITE for nginx role"
+- Include var_file to allow override COMMON_SHIB_ONLY_SITE for nginx role
+- Add Stanford maintenance page
+- Add missing default for certs template version

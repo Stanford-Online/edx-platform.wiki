@@ -1,4 +1,4 @@
-# Release Notes 2015-07-01
+# Release Notes 2016-01-22
 
 ## platform
 - Upgrade ImageModal XBlock

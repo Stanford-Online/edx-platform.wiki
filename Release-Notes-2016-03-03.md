@@ -1,4 +1,4 @@
-# Release Notes 2016-03-04
+# Release Notes 2016-03-03
 
 ## platform
 - Rename rescind cert command in sysadmin (azimpradhan)

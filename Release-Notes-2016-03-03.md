@@ -8,9 +8,3 @@
 - Add update_cert_status management command (azimpradhan)
 - render mathjax in svg by default (TNL-4145) (Adam Palay)
 - update mathjax to 2.6 (TNL-4104) and (TNL-4094) (Adam Palay)
-
-## configuration-secure
-- Override marketing URL for CME courses (stv)
-- Use S3 storage for file uploads (Kevin Luo)
-- Create AWS access credentials for stage (stv)
-- Disable Problem On Page modal by default (Giulio Gratta)

@@ -16,3 +16,10 @@ sudo mongod -f /etc/mongodb.conf
 ```
 
 This will make sure that the same database gets used, but will also put logs in the places you expect them.
+
+The above doesn't always work for me (dca) but this does:
+```
+sudo rm /edx/var/mongo/mongodb/mongod.lock
+sudo mongod -repair --config /etc/mongod.conf
+sudo chown -R mongodb:mongodb /edx/var/mongo/mongodb/.
+```

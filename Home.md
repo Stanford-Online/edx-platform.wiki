@@ -10,3 +10,6 @@ Lists of features, bug fixes, and other code changes that were installed in vari
 Documentation by developers on how to do various tasks surrounding development of Open edX.
 
 ***
+
+## [[Style Guide]]
+Style guides used at Stanford

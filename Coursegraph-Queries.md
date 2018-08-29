@@ -49,3 +49,15 @@ RETURN
 	count(o)
 ```
 
+## Block types
+#### Give types and frequencies of each block type in all courses combined
+```
+MATCH
+    (c:course) -[:PARENT_OF*]-> (n:item)
+RETURN
+    distinct(n.block_type) as blockType,
+    count(n.block_type) as number
+order by
+    number DESC
+```
+** asdf

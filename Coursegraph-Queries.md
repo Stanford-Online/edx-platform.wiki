@@ -17,7 +17,7 @@ RETURN n
 
 ## Due dates
 These queries are primitive and will need more refinement.
-### Check for valid due dates
+#### Check for valid due dates
 ```
 MATCH (c:course) -[:PARENT_OF*]-> (n:sequential)
 WHERE 
@@ -25,7 +25,7 @@ WHERE
 	AND n.due <= c.end
 RETURN n.display_name as valid_due_dates
 ```
-### Check for invalid due dates
+#### Check for invalid due dates
 ```
 MATCH (c:course) -[:PARENT_OF*]-> (n:sequential)
 WHERE 
@@ -35,13 +35,13 @@ RETURN n.display_name as invalid_due_dates
 ```
 
 ## Advanced modules
-### Give names of courses using advanced modules and their list of advanced modules
+#### Give names of courses using advanced modules and their list of advanced modules
 ```
 MATCH (n) 
 WHERE EXISTS(n.advanced_modules) 
 RETURN n.course_key as course_name, n.advanced_modules as modules
 ```
-### How often an advanced module is used in a course (openassessment in this example)
+#### How often an advanced module is used in a course (openassessment in this example)
 ```
 MATCH 
 	(c:course) -[:PARENT_OF*]-> (o:openassessment)

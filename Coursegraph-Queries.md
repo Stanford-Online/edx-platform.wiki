@@ -60,4 +60,4 @@ RETURN
 order by
     number DESC
 ```
-** asdf
+** To localize query to one course in particular, add a `WHERE c.course_key = "INSERT COURSE KEY HERE"` before `RETURN`.

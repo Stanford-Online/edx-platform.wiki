@@ -9,5 +9,7 @@ Documentation by developers on how to do various tasks surrounding development o
 ## [[Style Guide]]
 Style guides used at Stanford
 
+***
+
 ## [[Coursegraph Queries]]
 Queries for courses on neo4j

@@ -8,6 +8,13 @@ For EdX's sample queries, look [here](https://openedx.atlassian.net/wiki/spaces/
 
 What follows is a list of queries that can be run on our courses in addition to EdX's list.
 
+# Naming nodes to their actual display names instead of initial setting of "None"
+```
+MATCH (n)
+SET n.name = n.display_name
+RETURN n
+```
+
 # Due dates
 These queries are primitive and will need more refinement.
 ### Check for valid due dates
@@ -34,3 +41,11 @@ MATCH (n)
 WHERE EXISTS(n.advanced_modules) 
 RETURN n.course_key as course_name, n.advanced_modules as modules
 ```
+### How often an advanced module is used in a course (openassessment in this example)
+```
+MATCH 
+	(c:course) -[:PARENT_OF*]-> (o:openassessment)
+RETURN
+	count(o)
+```
+

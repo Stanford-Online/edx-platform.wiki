@@ -83,3 +83,31 @@ RETURN
 	h.data,
 	"https://studio.stage.lagunita.stanford.edu/container/" + h.location as link
 ```
+
+## Search the most recently edited blocks
+#### In a specified course (in this case, the Demo Course)
+```
+MATCH 
+	(c:course) -[:PARENT_OF*]-> (n:item)
+WHERE
+	c.course_key = "course-v1:edX+DemoX+Demo_Course"
+	AND n.edited_on >= '2018-08-01' // or any recent date
+RETURN
+	n.block_type as block_type,
+	n.display_name as display_name,
+	n.location as location
+LIMIT 25
+```
+#### in general, without any course specification
+```
+MATCH 
+	(c:course) -[:PARENT_OF*]-> (n:item)
+WHERE
+	n.edited_on >= '2018-08-01' // or any recent date
+RETURN
+	n.block_type as block_type,
+	n.display_name as display_name,
+	n.course_key as course_key,
+	n.location as location
+LIMIT 25
+```

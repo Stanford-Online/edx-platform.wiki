@@ -1,6 +1,10 @@
+For information on how to write queries in Cypher (Neo4j's query language), reference the following:
+* [EdX's Introduction to Coursegraph](https://openedx.atlassian.net/wiki/spaces/SUST/pages/96698687/CourseGraph)
+* [Neo4j's Intro to Cypher](https://neo4j.com/developer/cypher-query-language/)
+* [Neo4j Cypher Refcard](https://neo4j.com/docs/cypher-refcard/current/)
+* [Cypher Section of Neo4j Developer Manual](https://neo4j.com/docs/developer-manual/current/cypher/)
+
 For EdX's sample queries, look [here](https://openedx.atlassian.net/wiki/spaces/SUST/pages/135102646/CourseGraph+Queries#CourseGraphQueries-Whatcoursesdon'tuseedX'sbuilt-indiscussions?).
 
-#asdf
-## asdf
-### asdf
-#### asdf
+What follows is a list of queries that can be run on our courses in addition to EdX's list.
+# 

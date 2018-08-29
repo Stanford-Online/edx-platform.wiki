@@ -61,3 +61,25 @@ order by
     number DESC
 ```
 ** To localize query to one course in particular, add a `WHERE c.course_key = "INSERT COURSE KEY HERE"` before `RETURN`.
+
+## Old ImageModal blocks
+#### Find all courses with one or more instances of the old ImageModal
+```
+MATCH
+	(c:course)-[:PARENT_OF*]->(h:item)
+WHERE
+	h.data CONTAINS 'modal-content'
+RETURN
+	distinct(h.course_key)
+```
+#### Find all instances of the old ImageModal
+```
+MATCH
+	(c:course)-[:PARENT_OF*]->(h:item)
+WHERE
+	h.data CONTAINS 'modal-content'
+RETURN
+	h.course_key,
+	h.data,
+	"https://studio.stage.lagunita.stanford.edu/container/" + h.location as link
+```

@@ -11,8 +11,10 @@ What follows is a list of queries that can be run on our courses in addition to 
 # Due dates
 These queries are primitive and will need more refinement.
 ### Check for valid due dates
-```MATCH (c:course) -[:PARENT_OF*]-> (n:sequential)
+```
+MATCH (c:course) -[:PARENT_OF*]-> (n:sequential)
 WHERE 
 	n.due > c.start
 	AND n.due <= c.end
-RETURN n.display_name as valid_due_dates```
+RETURN n.display_name as valid_due_dates
+```

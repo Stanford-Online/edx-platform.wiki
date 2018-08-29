@@ -26,4 +26,11 @@ WHERE
 	AND n.due > c.end
 RETURN n.display_name as invalid_due_dates
 ```
-# DAD
+
+# Advanced modules
+### Give names of courses using advanced modules and their list of advanced modules
+```
+MATCH (n) 
+WHERE EXISTS(n.advanced_modules) 
+RETURN n.course_key as course_name, n.advanced_modules as modules
+```

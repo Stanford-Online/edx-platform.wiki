@@ -18,3 +18,11 @@ WHERE
 	AND n.due <= c.end
 RETURN n.display_name as valid_due_dates
 ```
+### Check for invalid due dates
+```
+MATCH (c:course) -[:PARENT_OF*]-> (n:sequential)
+WHERE 
+	n.due <= c.start
+	AND n.due > c.end
+RETURN n.display_name as invalid_due_dates
+```

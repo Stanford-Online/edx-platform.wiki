@@ -7,4 +7,13 @@ For information on how to write queries in Cypher (Neo4j's query language), refe
 For EdX's sample queries, look [here](https://openedx.atlassian.net/wiki/spaces/SUST/pages/135102646/CourseGraph+Queries#CourseGraphQueries-Whatcoursesdon'tuseedX'sbuilt-indiscussions?).
 
 What follows is a list of queries that can be run on our courses in addition to EdX's list.
-# 
+
+# Due dates
+These queries are primitive and will need more refinement.
+### Check for valid due dates
+> MATCH (c:course) -[:PARENT_OF*]-> (n:sequential)
+WHERE 
+	n.due > c.start
+	AND n.due <= c.end
+RETURN n.display_name as valid_due_dates
+

@@ -131,7 +131,7 @@ WHERE
 RETURN
 	(n)-[:PARENT_OF]->()
 ```
-### Similar query but return the entire graph structure starting from the course block
+#### Similar query but return the entire graph structure starting from the course block
 ```
 MATCH
 	sibs = (c:course)-[:PARENT_OF]->(n:item)-[:PARENT_OF]->()-[:PRECEDES]->()

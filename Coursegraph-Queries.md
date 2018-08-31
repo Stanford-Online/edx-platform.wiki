@@ -111,3 +111,32 @@ RETURN
 	n.location as location
 LIMIT 25
 ```
+
+## Sibling blocks
+#### Return all sibling blocks in a course
+```
+MATCH 
+	sibs = (c:course)-[:PARENT_OF*]->()-[r:PRECEDES]->()
+WHERE
+	c.course_key = "course-v1:edX+DemoX+Demo_Course"
+RETURN
+	count(sibs)
+```
+#### Return chapters with multiple subsections
+```
+MATCH
+	sibs = (c:course)-[:PARENT_OF]->(n:item)-[:PARENT_OF]->()-[:PRECEDES]->()
+WHERE
+	c.course_key = "course-v1:edX+DemoX+Demo_Course"
+RETURN
+	(n)-[:PARENT_OF]->()
+```
+### Similar query but return the entire graph structure starting from the course block
+```
+MATCH
+	sibs = (c:course)-[:PARENT_OF]->(n:item)-[:PARENT_OF]->()-[:PRECEDES]->()
+WHERE
+	c.course_key = "course-v1:edX+DemoX+Demo_Course"
+RETURN
+	sibs
+```
